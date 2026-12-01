@@ -13,9 +13,9 @@ One buy per coin, fixed stakes, no clock, no randomness: every decision is a pur
 
 ## Results (dev window, kit's local grader)
 
-- Net PnL **+0.560 SOL** on the 24 h dev window (87 coins, 34 wins, max drawdown 9.3%)
-- Per-6 h slices: 24 / 21 / 41 / 34 coins traded, so the 20-coin guardrail clears on every slice
-- PnL without the top 3 coins: −0.63 SOL — the edge is concentrated, as with every pump.fun bot; the deep tier's completers carry it
+- Net PnL **+0.277 SOL** on the 24 h dev window (89 coins, 34 wins, max drawdown 12.4%)
+- Per-6 h slices: 24 / 22 / 39 / 32 coins traded, so the 20-coin guardrail clears on every slice
+- PnL without the top 3 coins: −1.04 SOL — the edge is concentrated, as with every pump.fun bot; the deep tier's completers carry it (top 3 coins are 47% of gains). Stress reshuffles: 6/20 positive, median −0.4 SOL — the dev score leans on this window's coins, as the kit itself warns; the final window is fresh data either way
 
 ## Run it
 
